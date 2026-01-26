@@ -9,7 +9,6 @@ services:
       - ./models/:/app/ComfyUI/models/
       - ./output/:/app/ComfyUI/output/
       - ./custom_nodes/:/app/ComfyUI/custom_nodes/
-      - ./setup/:/app/setup/
     ports:
       - "8188:8188"
     deploy:
@@ -27,4 +26,3 @@ services:
       - /data/models/:/app/ComfyUI/models/
       - ./output/:/app/ComfyUI/output/
       - ./custom_nodes/:/app/ComfyUI/custom_nodes/
-      - ./setup/:/app/setup/
