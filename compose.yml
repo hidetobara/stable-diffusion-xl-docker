@@ -23,6 +23,6 @@ services:
     profiles:
       - ryzen27
     volumes:
-      - /data/models/:/app/ComfyUI/models/
-      - ./output/:/app/ComfyUI/output/
+      - /data/share/models/:/app/ComfyUI/models/
+      - /data/share/output/:/app/ComfyUI/output/
       - ./custom_nodes/:/app/ComfyUI/custom_nodes/

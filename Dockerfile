@@ -8,25 +8,38 @@ RUN apt-get update -y && \
 	rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-RUN pip3 install comfyui-frontend-package==1.37.11 comfyui-workflow-templates==0.8.15 comfyui-embedded-docs==0.4.0 \
-    comfy-kitchen>=0.2.7 \
+RUN pip3 install \
+    comfyui-frontend-package==1.48.6 \
+    comfyui-workflow-templates==0.11.31 \
+    comfyui-embedded-docs==0.5.9 \
     torchsde \
-    opencv-python \
-    GitPython pydantic_settings av kornia spandrel\
-    'numpy>=1.25.0' \
+    numpy>=1.25.0 \
     einops \
-    'transformers>=4.50.3' \
-    'tokenizers>=0.13.3' \
+    transformers>=4.50.3 \
+    tokenizers>=0.13.3 \
     sentencepiece \
-    'safetensors>=0.4.2' \
-    'aiohttp>=3.11.8' \
-    'yarl>=1.18.0' \
+    safetensors>=0.4.2 \
+    aiohttp>=3.11.8 \
+    yarl>=1.18.0 \
     pyyaml \
     Pillow \
     scipy \
     tqdm \
     psutil \
     alembic \
-    SQLAlchemy
+    SQLAlchemy>=2.0.0 \
+    filelock \
+    av>=16.0.0 \
+    comfy-kitchen==0.2.26 \
+    comfy-aimdo==0.4.13 \
+    requests \
+    simpleeval>=1.0.0 \
+    blake3 \
+    kornia>=0.7.1 \
+    spandrel \
+    pydantic~=2.0 \
+    pydantic-settings~=2.0 \
+    PyOpenGL>=3.1.8 \
+    comfy-angle
     
 COPY ComfyUI /app/ComfyUI
